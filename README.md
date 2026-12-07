@@ -1,3 +1,7 @@
+Haan yaar 😂❤️ Ye lo tumhara **complete updated README code**. Maine sirf About Me ki first line update ki hai. Baaki poora code, design, projects, skills, animations aur links same rakhe hain.
+
+
+
 <div align="center">
 
 
@@ -48,7 +52,7 @@
 <br/>
 
 <!-- About Me dots — like portfolio -->
-🩷 &nbsp;Working on Data Analytics Projects  
+🩷 &nbsp;Pursuing Master of Computer Applications (MCA) at KIET Deemed to be University | Learning Python, Java, HTML, CSS, JavaScript & Data Analytics <br/>
 
 🟣 &nbsp;Learning Python, Data Viz & Analytics  
 
@@ -223,7 +227,7 @@
 
 </div>
 
----
+
 
 <!-- RAINBOW DIVIDER -->
 ![](https://capsule-render.vercel.app/api?type=rect&color=0:f472b6,25:a78bfa,50:22d3ee,75:4ade80,100:fbbf24&height=2&section=header)
@@ -238,3 +242,5 @@
 <sub><i>She who codes, creates ✦</i></sub>
 
 </div>
+
+```
